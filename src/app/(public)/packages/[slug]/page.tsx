@@ -63,7 +63,7 @@ export default async function PackageDetailPage({
             className="object-cover opacity-60"
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-savannah/95 via-savannah/40 to-transparent" />
+        <div className="absolute inset-0 hero-scrim" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-12 pt-24 text-ivory sm:px-6 lg:px-8">
           <Link
@@ -77,12 +77,12 @@ export default async function PackageDetailPage({
             <span className="rounded-full bg-gold px-3 py-1 text-savannah">
               {CATEGORY_LABELS[pkg.category]}
             </span>
-            <span className="inline-flex items-center gap-1 text-ivory/90">
+            <span className="inline-flex items-center gap-1 text-ivory">
               <Calendar className="h-3.5 w-3.5 text-gold" />
               {durationText}
             </span>
             {pkg.destination && (
-              <span className="inline-flex items-center gap-1 text-ivory/90">
+              <span className="inline-flex items-center gap-1 text-ivory">
                 <MapPin className="h-3.5 w-3.5 text-gold" />
                 {pkg.destination.name}, {pkg.destination.country}
               </span>
@@ -115,7 +115,7 @@ export default async function PackageDetailPage({
                   {pkg.itinerary.map((day) => (
                     <div
                       key={day.day}
-                      className="rounded-2xl border border-savannah/10 bg-alabaster p-6"
+                      className="rounded-2xl border border-border-light bg-alabaster p-6"
                     >
                       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
                         Day {day.day}
@@ -127,7 +127,7 @@ export default async function PackageDetailPage({
                         {day.description}
                       </p>
                       {(day.meals || day.accommodation) && (
-                        <div className="mt-4 flex flex-wrap gap-4 border-t border-savannah/10 pt-3 text-xs text-slate-warm">
+                        <div className="mt-4 flex flex-wrap gap-4 border-t border-border-light pt-3 text-xs text-slate-warm">
                           {day.meals && <span>Meals: {day.meals}</span>}
                           {day.accommodation && (
                             <span>Stay: {day.accommodation}</span>
@@ -141,11 +141,11 @@ export default async function PackageDetailPage({
             )}
 
             <div className="grid gap-6 sm:grid-cols-2">
-              <div className="rounded-2xl border border-savannah/10 bg-alabaster p-6">
+              <div className="rounded-2xl border border-border-light bg-alabaster p-6">
                 <h3 className="font-display text-2xl font-semibold text-savannah">
                   Inclusions
                 </h3>
-                <ul className="mt-4 space-y-2.5 text-sm text-ink/85">
+                <ul className="mt-4 space-y-2.5 text-sm text-ink-muted">
                   {pkg.inclusions.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-savannah" />
@@ -155,11 +155,11 @@ export default async function PackageDetailPage({
                 </ul>
               </div>
 
-              <div className="rounded-2xl border border-savannah/10 bg-alabaster p-6">
+              <div className="rounded-2xl border border-border-light bg-alabaster p-6">
                 <h3 className="font-display text-2xl font-semibold text-savannah">
                   Exclusions
                 </h3>
-                <ul className="mt-4 space-y-2.5 text-sm text-ink/85">
+                <ul className="mt-4 space-y-2.5 text-sm text-ink-muted">
                   {pkg.exclusions.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />
@@ -172,7 +172,7 @@ export default async function PackageDetailPage({
           </div>
 
           <aside>
-            <div className="sticky top-28 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm">
+            <div className="sticky top-28 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
                 {pkg.price_note}
               </p>
@@ -199,7 +199,7 @@ export default async function PackageDetailPage({
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex w-full items-center justify-center gap-2 rounded-full border border-[#25D366] px-5 py-3 text-sm font-semibold text-[#1a9c4a] transition-colors hover:bg-[#25D366]/10"
+                  className="flex w-full items-center justify-center gap-2 rounded-full border border-[#25D366] px-5 py-3 text-sm font-semibold text-[#1a9c4a] transition-colors hover:bg-sand"
                 >
                   <MessageCircle className="h-4 w-4" />
                   Enquire on WhatsApp

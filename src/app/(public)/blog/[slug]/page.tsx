@@ -78,7 +78,7 @@ export default async function BlogPostPage({
         </div>
       )}
 
-      <div className="mt-10 space-y-6 text-base leading-relaxed text-ink/90">
+      <div className="mt-10 space-y-6 text-base leading-relaxed text-ink-muted">
         {paragraphs.map((paragraph, index) => (
           <p key={index}>{paragraph}</p>
         ))}
@@ -88,7 +88,7 @@ export default async function BlogPostPage({
         <h2 className="font-display text-3xl font-semibold">
           Inspired to Plan This Journey?
         </h2>
-        <p className="mt-2 text-sm text-ivory/80">
+        <p className="mt-2 text-sm text-ivory-muted">
           Browse our curated packages or ask our team to build a custom
           itinerary around your dates.
         </p>
@@ -101,7 +101,7 @@ export default async function BlogPostPage({
           </Link>
           <Link
             href="/book"
-            className="rounded-full border border-ivory/35 px-5 py-2.5 text-sm font-semibold text-ivory hover:bg-ivory/10"
+            className="rounded-full border border-border-dark px-5 py-2.5 text-sm font-semibold text-ivory hover:bg-canopy"
           >
             Plan a Custom Trip
           </Link>

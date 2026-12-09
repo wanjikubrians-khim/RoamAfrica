@@ -6,7 +6,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-savannah text-ivory/90">
+    <footer className="bg-savannah text-ivory">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="space-y-4">
           <Link href="/" className="inline-block">
@@ -14,7 +14,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
               {settings.company_name}
             </span>
           </Link>
-          <p className="text-sm leading-relaxed text-ivory/75">
+          <p className="text-sm leading-relaxed text-ivory-muted">
             {settings.tagline} Memorable, affordable, and well-organized travel
             experiences across Kenya, East Africa, and international
             destinations.
@@ -86,7 +86,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
           <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-gold">
             Contact
           </h3>
-          <ul className="mt-4 space-y-3 text-sm text-ivory/80">
+          <ul className="mt-4 space-y-3 text-sm text-ivory-muted">
             <li className="flex items-start gap-2.5">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
               <span>{settings.phone}</span>
@@ -103,8 +103,8 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         </div>
       </div>
 
-      <div className="border-t border-ivory/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-6 text-xs text-ivory/65 sm:flex-row sm:px-6 lg:px-8">
+      <div className="border-t border-border-dark">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-6 text-xs text-ivory-subtle sm:flex-row sm:px-6 lg:px-8">
           <p>
             &copy; {year} {settings.company_name}. All rights reserved.
           </p>

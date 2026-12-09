@@ -62,7 +62,7 @@ export default async function AdminOverviewPage() {
       </div>
 
       {!supabase && (
-        <div className="rounded-2xl border border-terracotta/30 bg-terracotta/10 p-5 text-sm text-ink">
+        <div className="rounded-2xl border border-terracotta bg-terracotta-soft p-5 text-sm text-ink">
           Supabase is not connected yet. Add your Supabase keys to{" "}
           <code className="font-mono text-xs">.env.local</code> and push the CLI
           migrations to enable live dashboard operations.
@@ -74,7 +74,7 @@ export default async function AdminOverviewPage() {
           <Link
             key={card.label}
             href={card.href}
-            className="rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm transition-shadow hover:shadow-md"
+            className="rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm transition-shadow hover:shadow-md"
           >
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-warm">
               {card.label}

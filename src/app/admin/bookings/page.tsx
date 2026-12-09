@@ -33,9 +33,9 @@ export default async function AdminBookingsPage() {
         </p>
       </div>
 
-      <div className="overflow-x-auto rounded-2xl border border-savannah/10 bg-alabaster shadow-sm">
+      <div className="overflow-x-auto rounded-2xl border border-border-light bg-alabaster shadow-sm">
         <table className="w-full text-left text-sm">
-          <thead className="border-b border-savannah/10 bg-sand/50 text-xs uppercase tracking-wider text-slate-warm">
+          <thead className="border-b border-border-light bg-sand-soft text-xs uppercase tracking-wider text-slate-warm">
             <tr>
               <th className="px-4 py-3">Reference</th>
               <th className="px-4 py-3">Client</th>
@@ -45,7 +45,7 @@ export default async function AdminBookingsPage() {
               <th className="px-4 py-3">Status</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-savannah/10">
+          <tbody className="divide-y divide-border-light">
             {bookings.length === 0 ? (
               <tr>
                 <td
@@ -92,7 +92,7 @@ export default async function AdminBookingsPage() {
                       <select
                         name="status"
                         defaultValue={booking.status}
-                        className="rounded-lg border border-savannah/20 bg-ivory px-2.5 py-1.5 text-xs font-medium capitalize"
+                        className="rounded-lg border border-border-light bg-ivory px-2.5 py-1.5 text-xs font-medium capitalize"
                       >
                         {BOOKING_STATUSES.map((status) => (
                           <option key={status} value={status}>

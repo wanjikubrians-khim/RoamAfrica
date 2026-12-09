@@ -48,7 +48,7 @@ export default async function DestinationDetailPage({
             className="object-cover opacity-60"
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-savannah/95 via-savannah/35 to-transparent" />
+        <div className="absolute inset-0 hero-scrim" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-12 pt-24 text-ivory sm:px-6 lg:px-8">
           <Link
@@ -65,7 +65,7 @@ export default async function DestinationDetailPage({
           <h1 className="mt-1 font-display text-5xl font-semibold sm:text-6xl">
             {destination.name}
           </h1>
-          <p className="mt-3 max-w-2xl text-base text-ivory/85">
+          <p className="mt-3 max-w-2xl text-base text-ivory-muted">
             {destination.short_description}
           </p>
         </div>
@@ -92,7 +92,7 @@ export default async function DestinationDetailPage({
                   {destination.activities.map((activity) => (
                     <div
                       key={activity}
-                      className="flex items-center gap-2.5 rounded-xl border border-savannah/10 bg-alabaster px-4 py-3 text-sm text-ink"
+                      className="flex items-center gap-2.5 rounded-xl border border-border-light bg-alabaster px-4 py-3 text-sm text-ink"
                     >
                       <Check className="h-4 w-4 shrink-0 text-terracotta" />
                       <span>{activity}</span>
@@ -104,7 +104,7 @@ export default async function DestinationDetailPage({
           </div>
 
           <aside className="space-y-6">
-            <div className="rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm">
+            <div className="rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
                 Trip Snapshot
               </p>
@@ -119,7 +119,7 @@ export default async function DestinationDetailPage({
                   </p>
                 </div>
                 {destination.best_time_to_visit && (
-                  <div className="border-t border-savannah/10 pt-4">
+                  <div className="border-t border-border-light pt-4">
                     <p className="text-xs text-slate-warm">Best Time to Visit</p>
                     <p className="mt-1 font-medium text-ink">
                       {destination.best_time_to_visit}
@@ -139,7 +139,7 @@ export default async function DestinationDetailPage({
         </div>
 
         {relatedPackages.length > 0 && (
-          <div className="mt-20 border-t border-savannah/10 pt-14">
+          <div className="mt-20 border-t border-border-light pt-14">
             <h2 className="font-display text-3xl font-semibold text-savannah">
               Available Packages in {destination.name}
             </h2>
@@ -148,7 +148,7 @@ export default async function DestinationDetailPage({
                 <Link
                   key={pkg.id}
                   href={`/packages/${pkg.slug}`}
-                  className="group overflow-hidden rounded-2xl border border-savannah/10 bg-alabaster shadow-sm transition-shadow hover:shadow-md"
+                  className="group overflow-hidden rounded-2xl border border-border-light bg-alabaster shadow-sm transition-shadow hover:shadow-md"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-sand">
                     {pkg.cover_image_url && (
@@ -159,7 +159,7 @@ export default async function DestinationDetailPage({
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     )}
-                    <span className="absolute left-3 top-3 rounded-full bg-ivory/95 px-3 py-1 text-xs font-semibold text-savannah">
+                    <span className="absolute left-3 top-3 rounded-full bg-ivory px-3 py-1 text-xs font-semibold text-savannah">
                       {CATEGORY_LABELS[pkg.category]}
                     </span>
                   </div>

@@ -44,7 +44,7 @@ export function BookingForm({
     );
 
     return (
-      <div className="rounded-2xl border border-savannah/15 bg-alabaster p-8 text-center shadow-sm">
+      <div className="rounded-2xl border border-border-light bg-alabaster p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto h-12 w-12 text-savannah" />
         <h2 className="mt-4 font-display text-3xl font-semibold text-savannah">
           Booking Request Received
@@ -75,7 +75,7 @@ export function BookingForm({
   return (
     <form
       action={formAction}
-      className="space-y-6 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm sm:p-8"
+      className="space-y-6 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm sm:p-8"
     >
       <input type="hidden" name="booking_type" value={bookingType} />
       <input type="hidden" name="preferred_currency" value={currency} />
@@ -99,7 +99,7 @@ export function BookingForm({
               className={`rounded-xl border px-4 py-3 text-sm font-semibold transition-colors ${
                 bookingType === tab.id
                   ? "border-savannah bg-savannah text-ivory"
-                  : "border-savannah/15 bg-ivory text-savannah hover:bg-sand"
+                  : "border-border-light bg-ivory text-savannah hover:bg-sand"
               }`}
             >
               {tab.label}
@@ -120,7 +120,7 @@ export function BookingForm({
             id="package_id"
             name="package_id"
             defaultValue={initialPkg?.id || ""}
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           >
             <option value="">Choose a tour package...</option>
             {packages.map((pkg) => (
@@ -144,7 +144,7 @@ export function BookingForm({
             id="destination_id"
             name="destination_id"
             defaultValue={initialDest?.id || ""}
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           >
             <option value="">Select a destination (optional)...</option>
             {destinations.map((dest) => (
@@ -168,7 +168,7 @@ export function BookingForm({
             id="preferred_start_date"
             name="preferred_start_date"
             type="date"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
         <div>
@@ -182,7 +182,7 @@ export function BookingForm({
             id="preferred_end_date"
             name="preferred_end_date"
             type="date"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
       </div>
@@ -200,7 +200,7 @@ export function BookingForm({
             max={100}
             defaultValue={2}
             required
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
         <div>
@@ -217,7 +217,7 @@ export function BookingForm({
             min={0}
             max={50}
             defaultValue={0}
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
         <div>
@@ -232,7 +232,7 @@ export function BookingForm({
             name="budget_range"
             type="text"
             placeholder={currency === "KES" ? "e.g. KES 80,000" : "e.g. $1,200"}
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
       </div>
@@ -251,7 +251,7 @@ export function BookingForm({
             type="text"
             required
             placeholder="Your full name"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
           {state?.fieldErrors?.client_name && (
             <p className="mt-1 text-xs text-red-600">
@@ -272,7 +272,7 @@ export function BookingForm({
             type="email"
             required
             placeholder="you@example.com"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
           {state?.fieldErrors?.client_email && (
             <p className="mt-1 text-xs text-red-600">
@@ -296,7 +296,7 @@ export function BookingForm({
             type="tel"
             required
             placeholder="+254 7XX XXX XXX"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
           {state?.fieldErrors?.client_phone && (
             <p className="mt-1 text-xs text-red-600">
@@ -316,7 +316,7 @@ export function BookingForm({
             name="client_country"
             type="text"
             placeholder="e.g. Kenya, United Kingdom, USA"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
       </div>
@@ -333,7 +333,7 @@ export function BookingForm({
           name="special_requests"
           rows={4}
           placeholder="Tell us about your preferred hotels, dietary needs, flights, honeymoon touches, or places you would like to combine..."
-          className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+          className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
         />
       </div>
 

@@ -39,7 +39,7 @@ export default async function DestinationsPage({
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Destinations Across Kenya, Africa &amp; Beyond
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             From iconic Big Five reserves and Indian Ocean coastlines to alpine
             peaks and cross-border East African adventures.
           </p>
@@ -61,7 +61,7 @@ export default async function DestinationsPage({
                 className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                   active
                     ? "bg-savannah text-ivory"
-                    : "border border-savannah/15 bg-alabaster text-savannah hover:bg-sand"
+                    : "border border-border-light bg-alabaster text-savannah hover:bg-sand"
                 }`}
               >
                 {item.label}
@@ -75,7 +75,7 @@ export default async function DestinationsPage({
             <Link
               key={dest.id}
               href={`/destinations/${dest.slug}`}
-              className="group overflow-hidden rounded-2xl border border-savannah/10 bg-alabaster shadow-sm transition-shadow hover:shadow-md"
+              className="group overflow-hidden rounded-2xl border border-border-light bg-alabaster shadow-sm transition-shadow hover:shadow-md"
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-sand">
                 {dest.cover_image_url && (
@@ -86,7 +86,7 @@ export default async function DestinationsPage({
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 )}
-                <span className="absolute left-3 top-3 rounded-full bg-ivory/95 px-3 py-1 text-xs font-semibold text-savannah">
+                <span className="absolute left-3 top-3 rounded-full bg-ivory px-3 py-1 text-xs font-semibold text-savannah">
                   {REGION_LABELS[dest.region]}
                 </span>
               </div>
@@ -115,7 +115,7 @@ export default async function DestinationsPage({
                   </div>
                 )}
 
-                <div className="mt-5 flex items-center justify-between border-t border-savannah/10 pt-4 text-sm">
+                <div className="mt-5 flex items-center justify-between border-t border-border-light pt-4 text-sm">
                   <span className="text-xs text-slate-warm">Est. from</span>
                   <span className="font-bold text-savannah">
                     <PriceDisplay

@@ -45,7 +45,7 @@ export default async function BlogPage({
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Travel Guide &amp; Tips
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             Practical destination guides, seasonal wildlife insights, visa
             checklists, and trip planning advice for Kenya and Africa.
           </p>
@@ -63,7 +63,7 @@ export default async function BlogPage({
                 className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                   active
                     ? "bg-savannah text-ivory"
-                    : "border border-savannah/15 bg-alabaster text-savannah hover:bg-sand"
+                    : "border border-border-light bg-alabaster text-savannah hover:bg-sand"
                 }`}
               >
                 {item.label}
@@ -76,7 +76,7 @@ export default async function BlogPage({
           {posts.map((post) => (
             <article
               key={post.id}
-              className="group flex flex-col overflow-hidden rounded-2xl border border-savannah/10 bg-alabaster shadow-sm transition-shadow hover:shadow-md"
+              className="group flex flex-col overflow-hidden rounded-2xl border border-border-light bg-alabaster shadow-sm transition-shadow hover:shadow-md"
             >
               <Link
                 href={`/blog/${post.slug}`}
@@ -90,7 +90,7 @@ export default async function BlogPage({
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 )}
-                <span className="absolute left-3 top-3 rounded-full bg-ivory/95 px-3 py-1 text-xs font-semibold text-savannah">
+                <span className="absolute left-3 top-3 rounded-full bg-ivory px-3 py-1 text-xs font-semibold text-savannah">
                   {CATEGORY_LABEL_MAP[post.category] || post.category}
                 </span>
               </Link>

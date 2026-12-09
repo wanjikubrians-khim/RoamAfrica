@@ -16,7 +16,7 @@ export function ReviewForm() {
 
   if (state?.success) {
     return (
-      <div className="rounded-2xl border border-savannah/15 bg-alabaster p-8 text-center">
+      <div className="rounded-2xl border border-border-light bg-alabaster p-8 text-center">
         <CheckCircle2 className="mx-auto h-10 w-10 text-savannah" />
         <h3 className="mt-3 font-display text-2xl font-semibold text-savannah">
           Thank You for Your Review
@@ -29,7 +29,7 @@ export function ReviewForm() {
   return (
     <form
       action={formAction}
-      className="space-y-5 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm sm:p-8"
+      className="space-y-5 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm sm:p-8"
     >
       <input type="hidden" name="rating" value={rating} />
 
@@ -50,7 +50,7 @@ export function ReviewForm() {
                 className={`h-6 w-6 ${
                   star <= rating
                     ? "fill-gold text-gold"
-                    : "text-savannah/25"
+                    : "text-savannah-muted"
                 }`}
               />
             </button>
@@ -68,7 +68,7 @@ export function ReviewForm() {
             type="text"
             required
             placeholder="e.g. Amina Hassan"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
         <div>
@@ -79,7 +79,7 @@ export function ReviewForm() {
             name="client_location"
             type="text"
             placeholder="e.g. Nairobi, Kenya"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
       </div>
@@ -93,7 +93,7 @@ export function ReviewForm() {
           type="text"
           required
           placeholder="e.g. 3-Day Maasai Mara Safari"
-          className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+          className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
         />
       </div>
 
@@ -106,7 +106,7 @@ export function ReviewForm() {
           rows={4}
           required
           placeholder="Tell future travelers about your guides, accommodation, and favorite moments..."
-          className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+          className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
         />
       </div>
 

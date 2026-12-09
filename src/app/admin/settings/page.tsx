@@ -18,7 +18,7 @@ export default async function AdminSettingsPage() {
 
       <form
         action={updateSiteSettingsAction}
-        className="space-y-6 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm"
+        className="space-y-6 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm"
       >
         <input type="hidden" name="id" value={settings.id} />
 
@@ -30,7 +30,7 @@ export default async function AdminSettingsPage() {
             <input
               name="company_name"
               defaultValue={settings.company_name}
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
           </div>
           <div>
@@ -40,7 +40,7 @@ export default async function AdminSettingsPage() {
             <input
               name="tagline"
               defaultValue={settings.tagline}
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
           </div>
         </div>
@@ -51,7 +51,7 @@ export default async function AdminSettingsPage() {
             <input
               name="phone"
               defaultValue={settings.phone}
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
           </div>
           <div>
@@ -60,7 +60,7 @@ export default async function AdminSettingsPage() {
               name="email"
               type="email"
               defaultValue={settings.email}
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
           </div>
           <div>
@@ -70,7 +70,7 @@ export default async function AdminSettingsPage() {
             <input
               name="whatsapp_number"
               defaultValue={settings.whatsapp_number}
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
           </div>
         </div>
@@ -82,11 +82,11 @@ export default async function AdminSettingsPage() {
           <input
             name="address"
             defaultValue={settings.address}
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
         </div>
 
-        <div className="border-t border-savannah/10 pt-5">
+        <div className="border-t border-border-light pt-5">
           <h2 className="font-display text-2xl font-semibold text-savannah">
             Homepage Hero
           </h2>
@@ -95,25 +95,25 @@ export default async function AdminSettingsPage() {
               name="hero_headline"
               defaultValue={settings.hero_config.headline}
               placeholder="Hero Headline"
-              className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
             <textarea
               name="hero_subheadline"
               rows={2}
               defaultValue={settings.hero_config.subheadline}
               placeholder="Hero Subheadline"
-              className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
             <input
               name="hero_media_url"
               defaultValue={settings.hero_config.media_url}
               placeholder="Hero Image URL"
-              className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+              className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
             />
           </div>
         </div>
 
-        <div className="border-t border-savannah/10 pt-5">
+        <div className="border-t border-border-light pt-5">
           <h2 className="font-display text-2xl font-semibold text-savannah">
             Top Announcement Banner
           </h2>
@@ -131,13 +131,13 @@ export default async function AdminSettingsPage() {
                 name="announcement_text"
                 defaultValue={settings.announcement_bar?.text}
                 placeholder="Announcement text"
-                className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+                className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
               />
               <input
                 name="announcement_link"
                 defaultValue={settings.announcement_bar?.link_url}
                 placeholder="Optional link URL (e.g. /packages?offer=true)"
-                className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+                className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
               />
             </div>
           </div>

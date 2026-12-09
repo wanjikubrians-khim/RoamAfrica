@@ -41,7 +41,7 @@ export default async function HomePage() {
             className="object-cover opacity-55"
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-savannah/90 via-savannah/40 to-savannah/30" />
+        <div className="absolute inset-0 hero-scrim" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-6">
@@ -51,20 +51,20 @@ export default async function HomePage() {
             <h1 className="font-display text-5xl font-semibold leading-tight text-ivory sm:text-6xl lg:text-7xl">
               {settings.hero_config.headline}
             </h1>
-            <p className="max-w-2xl text-base leading-relaxed text-ivory/85 sm:text-lg">
+            <p className="max-w-2xl text-base leading-relaxed text-ivory-muted sm:text-lg">
               {settings.hero_config.subheadline}
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
                 href="/packages"
-                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-terracotta/90"
+                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-terracotta-hover"
               >
                 Explore Packages
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/book"
-                className="inline-flex items-center gap-2 rounded-full border border-ivory/40 bg-ivory/10 px-7 py-3.5 text-sm font-semibold text-ivory backdrop-blur-sm transition-colors hover:bg-ivory hover:text-savannah"
+                className="inline-flex items-center gap-2 rounded-full border border-border-dark bg-canopy px-7 py-3.5 text-sm font-semibold text-ivory backdrop-blur-sm transition-colors hover:bg-ivory hover:text-savannah"
               >
                 Plan a Custom Trip
               </Link>
@@ -109,7 +109,7 @@ export default async function HomePage() {
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-savannah/90 via-savannah/25 to-transparent" />
+                <div className="absolute inset-0 card-scrim" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-ivory">
                   <div className="flex items-center gap-1 text-xs font-medium text-gold">
                     <MapPin className="h-3.5 w-3.5" />
@@ -118,7 +118,7 @@ export default async function HomePage() {
                   <h3 className="mt-1 font-display text-2xl font-semibold">
                     {dest.name}
                   </h3>
-                  <p className="mt-1 line-clamp-2 text-xs text-ivory/80">
+                  <p className="mt-1 line-clamp-2 text-xs text-ivory-muted">
                     {dest.short_description}
                   </p>
                   <p className="mt-3 text-xs font-semibold text-gold">
@@ -136,7 +136,7 @@ export default async function HomePage() {
       </section>
 
       {/* Popular Tour Packages */}
-      <section className="bg-sand/60 py-20">
+      <section className="bg-sand-soft py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -160,7 +160,7 @@ export default async function HomePage() {
             {packages.map((pkg) => (
               <article
                 key={pkg.id}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-savannah/10 bg-alabaster shadow-sm transition-shadow hover:shadow-md"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-border-light bg-alabaster shadow-sm transition-shadow hover:shadow-md"
               >
                 <Link
                   href={`/packages/${pkg.slug}`}
@@ -175,7 +175,7 @@ export default async function HomePage() {
                     />
                   )}
                   <div className="absolute left-3 top-3 flex gap-2">
-                    <span className="rounded-full bg-ivory/95 px-3 py-1 text-xs font-semibold text-savannah">
+                    <span className="rounded-full bg-ivory px-3 py-1 text-xs font-semibold text-savannah">
                       {CATEGORY_LABELS[pkg.category]}
                     </span>
                     {pkg.is_special_offer && (
@@ -212,7 +212,7 @@ export default async function HomePage() {
                     {pkg.summary}
                   </p>
 
-                  <div className="mt-auto flex items-end justify-between border-t border-savannah/10 pt-5">
+                  <div className="mt-auto flex items-end justify-between border-t border-border-light pt-5">
                     <div>
                       <p className="text-[11px] uppercase tracking-wider text-slate-warm">
                         {pkg.price_note}
@@ -252,7 +252,7 @@ export default async function HomePage() {
                 <h2 className="font-display text-3xl font-semibold sm:text-4xl">
                   Seasonal Offers Ready for Booking
                 </h2>
-                <p className="text-sm text-ivory/80">
+                <p className="text-sm text-ivory-muted">
                   Take advantage of curated group departures, honeymoon savings,
                   and early-bird safari rates tailored for both residents and
                   international guests.
@@ -282,7 +282,7 @@ export default async function HomePage() {
         </div>
 
         <div className="mt-12 grid gap-8 md:grid-cols-3">
-          <div className="rounded-2xl border border-savannah/10 bg-alabaster p-7">
+          <div className="rounded-2xl border border-border-light bg-alabaster p-7">
             <Compass className="h-7 w-7 text-terracotta" />
             <h3 className="mt-4 font-display text-2xl font-semibold text-savannah">
               Local Expertise
@@ -292,7 +292,7 @@ export default async function HomePage() {
               itineraries with trusted lodges, guides, and seamless transfers.
             </p>
           </div>
-          <div className="rounded-2xl border border-savannah/10 bg-alabaster p-7">
+          <div className="rounded-2xl border border-border-light bg-alabaster p-7">
             <ShieldCheck className="h-7 w-7 text-terracotta" />
             <h3 className="mt-4 font-display text-2xl font-semibold text-savannah">
               Transparent &amp; Reliable
@@ -302,7 +302,7 @@ export default async function HomePage() {
               WhatsApp support, and dedicated trip coordination.
             </p>
           </div>
-          <div className="rounded-2xl border border-savannah/10 bg-alabaster p-7">
+          <div className="rounded-2xl border border-border-light bg-alabaster p-7">
             <Sparkles className="h-7 w-7 text-terracotta" />
             <h3 className="mt-4 font-display text-2xl font-semibold text-savannah">
               Tailor-Made Journeys
@@ -316,7 +316,7 @@ export default async function HomePage() {
       </section>
 
       {/* Testimonials */}
-      <section className="bg-sand/60 py-20">
+      <section className="bg-sand-soft py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -340,17 +340,17 @@ export default async function HomePage() {
             {testimonials.map((review) => (
               <div
                 key={review.id}
-                className="flex flex-col rounded-2xl border border-savannah/10 bg-alabaster p-7"
+                className="flex flex-col rounded-2xl border border-border-light bg-alabaster p-7"
               >
                 <div className="flex gap-1 text-gold">
                   {Array.from({ length: review.rating }).map((_, idx) => (
                     <Star key={idx} className="h-4 w-4 fill-current" />
                   ))}
                 </div>
-                <p className="mt-4 flex-1 text-sm leading-relaxed text-ink/85">
+                <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-muted">
                   &ldquo;{review.review_text}&rdquo;
                 </p>
-                <div className="mt-6 border-t border-savannah/10 pt-4">
+                <div className="mt-6 border-t border-border-light pt-4">
                   <p className="text-sm font-semibold text-savannah">
                     {review.client_name}
                   </p>

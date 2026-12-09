@@ -47,7 +47,7 @@ export default function AboutPage() {
           <h1 className="mt-3 font-display text-5xl font-semibold sm:text-6xl">
             Discover Africa Through Thoughtful, Seamless Travel
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory/80">
+          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory-muted">
             RoamAfrica is a modern Tours and Travel company built to connect
             local and international explorers with the wildlife, coastlines,
             mountains, and vibrant cultures of Kenya, Africa, and beyond.
@@ -80,21 +80,21 @@ export default function AboutPage() {
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2">
-            <div className="rounded-2xl border border-savannah/10 bg-alabaster p-7">
+            <div className="rounded-2xl border border-border-light bg-alabaster p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
                 Our Mission
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-ink/85">
+              <p className="mt-3 text-sm leading-relaxed text-ink-muted">
                 To deliver memorable, affordable, and seamlessly organized
                 travel experiences that showcase the beauty of Africa while
                 upholding hospitality, safety, and local community impact.
               </p>
             </div>
-            <div className="rounded-2xl border border-savannah/10 bg-alabaster p-7">
+            <div className="rounded-2xl border border-border-light bg-alabaster p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
                 Our Vision
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-ink/85">
+              <p className="mt-3 text-sm leading-relaxed text-ink-muted">
                 To become East Africa&apos;s most trusted digital-first travel
                 partner, expanding effortlessly from Kenya&apos;s iconic
                 destinations to curated journeys worldwide.
@@ -104,7 +104,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-sand/60 py-20">
+      <section className="bg-sand-soft py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-terracotta">
@@ -121,7 +121,7 @@ export default function AboutPage() {
               return (
                 <div
                   key={item.title}
-                  className="rounded-2xl border border-savannah/10 bg-alabaster p-7"
+                  className="rounded-2xl border border-border-light bg-alabaster p-7"
                 >
                   <Icon className="h-7 w-7 text-terracotta" />
                   <h3 className="mt-4 font-display text-2xl font-semibold text-savannah">
@@ -149,7 +149,7 @@ export default function AboutPage() {
               </h2>
               <ul className="mt-6 space-y-3">
                 {DIFFERENCES.map((point) => (
-                  <li key={point} className="flex items-start gap-3 text-sm text-ivory/85">
+                  <li key={point} className="flex items-start gap-3 text-sm text-ivory-muted">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                     <span>{point}</span>
                   </li>
@@ -157,7 +157,7 @@ export default function AboutPage() {
               </ul>
             </div>
             <div className="flex flex-col items-start gap-4 lg:items-end">
-              <p className="max-w-md text-sm leading-relaxed text-ivory/80 lg:text-right">
+              <p className="max-w-md text-sm leading-relaxed text-ivory-muted lg:text-right">
                 Ready to plan a safari, beach getaway, or group excursion? Talk
                 to our travel planners or explore our curated packages.
               </p>
@@ -171,7 +171,7 @@ export default function AboutPage() {
                 </Link>
                 <Link
                   href="/book"
-                  className="inline-flex items-center gap-2 rounded-full border border-ivory/35 px-6 py-3 text-sm font-semibold text-ivory hover:bg-ivory/10"
+                  className="inline-flex items-center gap-2 rounded-full border border-border-dark px-6 py-3 text-sm font-semibold text-ivory hover:bg-canopy"
                 >
                   Plan a Custom Trip
                 </Link>

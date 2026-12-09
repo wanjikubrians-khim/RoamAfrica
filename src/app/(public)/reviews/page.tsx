@@ -22,7 +22,7 @@ export default async function ReviewsPage() {
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Client Testimonials &amp; Reviews
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             Hear from local and international travelers who have explored Kenya,
             East Africa, and beyond with RoamAfrica.
           </p>
@@ -34,17 +34,17 @@ export default async function ReviewsPage() {
           {reviews.map((review) => (
             <article
               key={review.id}
-              className="flex flex-col rounded-2xl border border-savannah/10 bg-alabaster p-7 shadow-sm"
+              className="flex flex-col rounded-2xl border border-border-light bg-alabaster p-7 shadow-sm"
             >
               <div className="flex gap-1 text-gold">
                 {Array.from({ length: review.rating }).map((_, idx) => (
                   <Star key={idx} className="h-4 w-4 fill-current" />
                 ))}
               </div>
-              <p className="mt-4 flex-1 text-sm leading-relaxed text-ink/85">
+              <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-muted">
                 &ldquo;{review.review_text}&rdquo;
               </p>
-              <div className="mt-6 border-t border-savannah/10 pt-4">
+              <div className="mt-6 border-t border-border-light pt-4">
                 <p className="text-sm font-semibold text-savannah">
                   {review.client_name}
                 </p>

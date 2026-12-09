@@ -31,7 +31,7 @@ export default async function AdminDestinationsPage() {
 
       <form
         action={createDestinationAction}
-        className="space-y-4 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm"
+        className="space-y-4 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm"
       >
         <h2 className="font-display text-2xl font-semibold text-savannah">
           Add New Destination
@@ -41,18 +41,18 @@ export default async function AdminDestinationsPage() {
             name="name"
             required
             placeholder="Destination Name (e.g. Amboseli)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="country"
             required
             placeholder="Country (e.g. Kenya)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <select
             name="region"
             defaultValue="kenya"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           >
             <option value="kenya">Kenya</option>
             <option value="east_africa">East Africa</option>
@@ -66,18 +66,18 @@ export default async function AdminDestinationsPage() {
             name="estimated_cost_kes"
             type="number"
             placeholder="Est. Cost (KES)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="estimated_cost_usd"
             type="number"
             placeholder="Est. Cost (USD)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="best_time_to_visit"
             placeholder="Best Time (e.g. July to October)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
         </div>
 
@@ -85,25 +85,25 @@ export default async function AdminDestinationsPage() {
           <input
             name="cover_image_url"
             placeholder="Cover Image URL"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="activities"
             placeholder="Activities (comma-separated, e.g. Game Drives, Balloon Safari)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
         </div>
 
         <input
           name="short_description"
           placeholder="Short summary for destination cards"
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
         <textarea
           name="description"
           rows={3}
           placeholder="Full destination description..."
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
 
         <div className="flex items-center justify-between">
@@ -120,9 +120,9 @@ export default async function AdminDestinationsPage() {
         </div>
       </form>
 
-      <div className="overflow-x-auto rounded-2xl border border-savannah/10 bg-alabaster shadow-sm">
+      <div className="overflow-x-auto rounded-2xl border border-border-light bg-alabaster shadow-sm">
         <table className="w-full text-left text-sm">
-          <thead className="border-b border-savannah/10 bg-sand/50 text-xs uppercase tracking-wider text-slate-warm">
+          <thead className="border-b border-border-light bg-sand-soft text-xs uppercase tracking-wider text-slate-warm">
             <tr>
               <th className="px-4 py-3">Destination</th>
               <th className="px-4 py-3">Region</th>
@@ -131,7 +131,7 @@ export default async function AdminDestinationsPage() {
               <th className="px-4 py-3 text-right">Actions</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-savannah/10">
+          <tbody className="divide-y divide-border-light">
             {destinations.length === 0 ? (
               <tr>
                 <td colSpan={5} className="px-4 py-8 text-center text-slate-warm">

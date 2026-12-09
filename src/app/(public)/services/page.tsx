@@ -46,7 +46,7 @@ export default function ServicesPage() {
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Flights, Accommodation &amp; Transfers
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             Let our travel desk handle your flight reservations, hotel stays,
             airport transfers, or full end-to-end holiday bundles.
           </p>
@@ -60,7 +60,7 @@ export default function ServicesPage() {
             return (
               <div
                 key={item.title}
-                className="rounded-2xl border border-savannah/10 bg-alabaster p-6"
+                className="rounded-2xl border border-border-light bg-alabaster p-6"
               >
                 <Icon className="h-7 w-7 text-terracotta" />
                 <h2 className="mt-4 font-display text-2xl font-semibold text-savannah">

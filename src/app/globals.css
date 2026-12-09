@@ -2,14 +2,23 @@
 
 @theme inline {
   --color-ivory: #faf7f2;
+  --color-ivory-muted: #dce2dd;
+  --color-ivory-subtle: #b8c4bc;
   --color-alabaster: #ffffff;
   --color-sand: #f2ebe1;
+  --color-sand-soft: #f5f0e8;
   --color-savannah: #1b3b2b;
   --color-canopy: #132a1f;
+  --color-savannah-muted: #c7d1cb;
   --color-terracotta: #c86d3b;
+  --color-terracotta-hover: #b35c2e;
+  --color-terracotta-soft: #f7eae2;
   --color-gold: #d4a353;
   --color-ink: #1c1e1d;
+  --color-ink-muted: #3d423f;
   --color-slate-warm: #5c615e;
+  --color-border-light: #e2dcd2;
+  --color-border-dark: #355847;
 
   --font-serif: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
@@ -20,8 +29,8 @@ html {
 }
 
 body {
-  background-color: var(--color-ivory);
-  color: var(--color-ink);
+  background-color: #faf7f2;
+  color: #1c1e1d;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }
@@ -31,4 +40,22 @@ h2,
 h3,
 .font-display {
   font-family: var(--font-serif);
+}
+
+.hero-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(27, 59, 43, 0.92) 0%,
+    rgba(27, 59, 43, 0.45) 55%,
+    rgba(27, 59, 43, 0.3) 100%
+  );
+}
+
+.card-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(27, 59, 43, 0.92) 0%,
+    rgba(27, 59, 43, 0.3) 50%,
+    rgba(27, 59, 43, 0) 100%
+  );
 }

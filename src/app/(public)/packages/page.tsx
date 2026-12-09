@@ -37,7 +37,7 @@ export default async function PackagesPage({
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Find Your Next Journey
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             Explore safari adventures, beach escapes, weekend getaways, group
             trips, honeymoons, and tailor-made private itineraries.
           </p>
@@ -51,7 +51,7 @@ export default async function PackagesPage({
             className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
               !category && !offerOnly
                 ? "bg-savannah text-ivory"
-                : "border border-savannah/15 bg-alabaster text-savannah hover:bg-sand"
+                : "border border-border-light bg-alabaster text-savannah hover:bg-sand"
             }`}
           >
             All Packages
@@ -61,7 +61,7 @@ export default async function PackagesPage({
             className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
               offerOnly
                 ? "bg-terracotta text-white"
-                : "border border-terracotta/30 bg-alabaster text-terracotta hover:bg-terracotta/10"
+                : "border border-terracotta bg-alabaster text-terracotta hover:bg-terracotta-soft"
             }`}
           >
             Special Offers
@@ -73,7 +73,7 @@ export default async function PackagesPage({
               className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                 category === key
                   ? "bg-savannah text-ivory"
-                  : "border border-savannah/15 bg-alabaster text-savannah hover:bg-sand"
+                  : "border border-border-light bg-alabaster text-savannah hover:bg-sand"
               }`}
             >
               {label}
@@ -82,7 +82,7 @@ export default async function PackagesPage({
         </div>
 
         {packages.length === 0 ? (
-          <div className="mt-12 rounded-2xl border border-savannah/10 bg-alabaster p-12 text-center">
+          <div className="mt-12 rounded-2xl border border-border-light bg-alabaster p-12 text-center">
             <h2 className="font-display text-2xl font-semibold text-savannah">
               No packages found in this category yet
             </h2>
@@ -102,7 +102,7 @@ export default async function PackagesPage({
             {packages.map((pkg) => (
               <article
                 key={pkg.id}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-savannah/10 bg-alabaster shadow-sm transition-shadow hover:shadow-md"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-border-light bg-alabaster shadow-sm transition-shadow hover:shadow-md"
               >
                 <Link
                   href={`/packages/${pkg.slug}`}
@@ -117,7 +117,7 @@ export default async function PackagesPage({
                     />
                   )}
                   <div className="absolute left-3 top-3 flex gap-2">
-                    <span className="rounded-full bg-ivory/95 px-3 py-1 text-xs font-semibold text-savannah">
+                    <span className="rounded-full bg-ivory px-3 py-1 text-xs font-semibold text-savannah">
                       {CATEGORY_LABELS[pkg.category]}
                     </span>
                     {pkg.is_special_offer && (
@@ -152,7 +152,7 @@ export default async function PackagesPage({
                   <p className="mt-2 line-clamp-2 text-sm text-slate-warm">
                     {pkg.summary}
                   </p>
-                  <div className="mt-auto flex items-end justify-between border-t border-savannah/10 pt-5">
+                  <div className="mt-auto flex items-end justify-between border-t border-border-light pt-5">
                     <div>
                       <p className="text-[11px] uppercase tracking-wider text-slate-warm">
                         {pkg.price_note}

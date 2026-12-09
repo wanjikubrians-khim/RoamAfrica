@@ -21,7 +21,7 @@ export default async function GalleryPage() {
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Photo &amp; Video Gallery
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             A visual showcase of our destinations, wildlife encounters, beach
             escapes, and unforgettable group journeys.
           </p>

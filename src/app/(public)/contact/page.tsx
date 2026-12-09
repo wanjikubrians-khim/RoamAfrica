@@ -31,7 +31,7 @@ export default async function ContactPage() {
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Contact RoamAfrica
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             Have questions about a package, travel dates, visas, or group
             discounts? Reach out directly and our team will be glad to assist.
           </p>
@@ -41,11 +41,11 @@ export default async function ContactPage() {
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-3">
           <div className="space-y-6">
-            <div className="rounded-2xl border border-savannah/10 bg-alabaster p-6">
+            <div className="rounded-2xl border border-border-light bg-alabaster p-6">
               <h2 className="font-display text-2xl font-semibold text-savannah">
                 Direct Contact
               </h2>
-              <ul className="mt-5 space-y-4 text-sm text-ink/85">
+              <ul className="mt-5 space-y-4 text-sm text-ink-muted">
                 <li className="flex items-start gap-3">
                   <Phone className="mt-0.5 h-5 w-5 shrink-0 text-terracotta" />
                   <div>
@@ -80,7 +80,7 @@ export default async function ContactPage() {
               </a>
 
               {socials.length > 0 && (
-                <div className="mt-6 border-t border-savannah/10 pt-5">
+                <div className="mt-6 border-t border-border-light pt-5">
                   <p className="text-xs font-semibold uppercase tracking-wider text-slate-warm">
                     Follow Us
                   </p>
@@ -91,7 +91,7 @@ export default async function ContactPage() {
                         href={url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="rounded-full border border-savannah/15 px-3 py-1 text-xs font-medium capitalize text-savannah hover:bg-sand"
+                        className="rounded-full border border-border-light px-3 py-1 text-xs font-medium capitalize text-savannah hover:bg-sand"
                       >
                         {platform}
                       </a>

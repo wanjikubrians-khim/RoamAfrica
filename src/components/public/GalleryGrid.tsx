@@ -35,7 +35,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
             className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
               category === tab.id
                 ? "bg-savannah text-ivory"
-                : "border border-savannah/15 bg-alabaster text-savannah hover:bg-sand"
+                : "border border-border-light bg-alabaster text-savannah hover:bg-sand"
             }`}
           >
             {tab.label}
@@ -69,16 +69,16 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
                   />
                 )}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-ivory/90 text-savannah shadow-md">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-ivory text-savannah shadow-md">
                     <Play className="ml-0.5 h-5 w-5 fill-current" />
                   </span>
                 </div>
               </>
             )}
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-savannah/90 via-savannah/30 to-transparent p-4 text-ivory">
+            <div className="absolute inset-x-0 bottom-0 card-scrim p-4 text-ivory">
               <p className="font-display text-xl font-semibold">{item.title}</p>
               {item.caption && (
-                <p className="mt-0.5 line-clamp-1 text-xs text-ivory/80">
+                <p className="mt-0.5 line-clamp-1 text-xs text-ivory-muted">
                   {item.caption}
                 </p>
               )}
@@ -89,7 +89,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
 
       {selected && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-ink p-4"
           onClick={() => setSelected(null)}
         >
           <div
@@ -100,7 +100,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
               type="button"
               onClick={() => setSelected(null)}
               aria-label="Close lightbox"
-              className="absolute right-3 top-3 z-10 rounded-full bg-black/60 p-2 text-white hover:bg-black"
+              className="absolute right-3 top-3 z-10 rounded-full bg-savannah p-2 text-white hover:bg-black"
             >
               <X className="h-5 w-5" />
             </button>
@@ -128,7 +128,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
                 {selected.title}
               </h3>
               {selected.caption && (
-                <p className="mt-1 text-sm text-ivory/80">{selected.caption}</p>
+                <p className="mt-1 text-sm text-ivory-muted">{selected.caption}</p>
               )}
             </div>
           </div>

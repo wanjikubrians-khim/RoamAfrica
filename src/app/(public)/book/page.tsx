@@ -33,7 +33,7 @@ export default async function BookPage({
           <h1 className="mt-2 font-display text-5xl font-semibold">
             Plan &amp; Book Your Journey
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory/80 sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ivory-muted sm:text-base">
             Select a curated package, pick a destination, or describe a
             tailor-made itinerary. Our travel specialists respond promptly with
             confirmation and payment options.
@@ -54,7 +54,7 @@ export default async function BookPage({
           </div>
 
           <aside className="space-y-6">
-            <div className="rounded-2xl border border-savannah/10 bg-alabaster p-6">
+            <div className="rounded-2xl border border-border-light bg-alabaster p-6">
               <h2 className="font-display text-2xl font-semibold text-savannah">
                 How Booking Works
               </h2>

@@ -15,7 +15,7 @@ export function ContactForm() {
 
   if (state?.success) {
     return (
-      <div className="rounded-2xl border border-savannah/15 bg-alabaster p-8 text-center">
+      <div className="rounded-2xl border border-border-light bg-alabaster p-8 text-center">
         <CheckCircle2 className="mx-auto h-10 w-10 text-savannah" />
         <h3 className="mt-3 font-display text-2xl font-semibold text-savannah">
           Message Sent
@@ -28,7 +28,7 @@ export function ContactForm() {
   return (
     <form
       action={formAction}
-      className="space-y-5 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm sm:p-8"
+      className="space-y-5 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm sm:p-8"
     >
       <input type="hidden" name="enquiry_type" value="general_contact" />
 
@@ -41,7 +41,7 @@ export function ContactForm() {
             name="client_name"
             type="text"
             required
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
         <div>
@@ -52,7 +52,7 @@ export function ContactForm() {
             name="client_email"
             type="email"
             required
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
       </div>
@@ -65,7 +65,7 @@ export function ContactForm() {
           <input
             name="client_phone"
             type="tel"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
         <div>
@@ -74,7 +74,7 @@ export function ContactForm() {
             name="subject"
             type="text"
             placeholder="e.g. Group trip enquiry"
-            className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
           />
         </div>
       </div>
@@ -86,7 +86,7 @@ export function ContactForm() {
           rows={5}
           required
           placeholder="How can we help plan your next trip?"
-          className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+          className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
         />
       </div>
 

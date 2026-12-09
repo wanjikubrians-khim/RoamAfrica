@@ -36,7 +36,7 @@ export function AdminSidebar() {
   }
 
   return (
-    <aside className="flex w-full flex-col border-b border-savannah/10 bg-savannah text-ivory lg:min-h-screen lg:w-64 lg:border-b-0 lg:border-r">
+    <aside className="flex w-full flex-col border-b border-border-light bg-savannah text-ivory lg:min-h-screen lg:w-64 lg:border-b-0 lg:border-r">
       <div className="flex items-center justify-between px-6 py-5">
         <Link href="/admin" className="font-display text-2xl font-semibold">
           RoamAfrica
@@ -46,7 +46,7 @@ export function AdminSidebar() {
         </Link>
         <Link
           href="/"
-          className="text-xs font-medium text-ivory/75 hover:text-gold"
+          className="text-xs font-medium text-ivory-muted hover:text-gold"
         >
           View Site
         </Link>
@@ -67,7 +67,7 @@ export function AdminSidebar() {
               className={`flex shrink-0 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors ${
                 active
                   ? "bg-ivory text-savannah"
-                  : "text-ivory/80 hover:bg-ivory/10 hover:text-ivory"
+                  : "text-ivory-muted hover:bg-canopy hover:text-ivory"
               }`}
             >
               <Icon className="h-4 w-4" />
@@ -77,11 +77,11 @@ export function AdminSidebar() {
         })}
       </nav>
 
-      <div className="hidden border-t border-ivory/10 p-4 lg:block">
+      <div className="hidden border-t border-border-dark p-4 lg:block">
         <form action={adminSignOutAction}>
           <button
             type="submit"
-            className="flex w-full items-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-medium text-ivory/80 hover:bg-ivory/10 hover:text-ivory"
+            className="flex w-full items-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-medium text-ivory-muted hover:bg-canopy hover:text-ivory"
           >
             <LogOut className="h-4 w-4" />
             <span>Sign Out</span>

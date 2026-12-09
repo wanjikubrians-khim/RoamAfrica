@@ -28,7 +28,7 @@ export default async function AdminGalleryPage() {
 
       <form
         action={createGalleryItemAction}
-        className="space-y-4 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm"
+        className="space-y-4 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm"
       >
         <h2 className="font-display text-2xl font-semibold text-savannah">
           Add Photo or Video
@@ -38,12 +38,12 @@ export default async function AdminGalleryPage() {
             name="title"
             required
             placeholder="Title"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <select
             name="media_type"
             defaultValue="image"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           >
             <option value="image">Image</option>
             <option value="video">Video</option>
@@ -51,7 +51,7 @@ export default async function AdminGalleryPage() {
           <select
             name="category"
             defaultValue="safari"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           >
             <option value="safari">Safari</option>
             <option value="beach">Beach</option>
@@ -66,12 +66,12 @@ export default async function AdminGalleryPage() {
           name="media_url"
           required
           placeholder="Media URL (Supabase Storage or HTTPS image/video link)"
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
         <input
           name="caption"
           placeholder="Caption (optional)"
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
 
         <div className="flex justify-end">
@@ -86,14 +86,14 @@ export default async function AdminGalleryPage() {
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {items.length === 0 ? (
-          <p className="col-span-full rounded-2xl border border-savannah/10 bg-alabaster p-8 text-center text-sm text-slate-warm">
+          <p className="col-span-full rounded-2xl border border-border-light bg-alabaster p-8 text-center text-sm text-slate-warm">
             No gallery items stored yet.
           </p>
         ) : (
           items.map((item) => (
             <div
               key={item.id}
-              className="flex flex-col justify-between rounded-2xl border border-savannah/10 bg-alabaster p-5 shadow-sm"
+              className="flex flex-col justify-between rounded-2xl border border-border-light bg-alabaster p-5 shadow-sm"
             >
               <div>
                 <span className="rounded-full bg-sand px-2.5 py-0.5 text-[11px] font-semibold uppercase text-savannah">

@@ -39,7 +39,7 @@ export default async function AdminPackagesPage() {
 
       <form
         action={createPackageAction}
-        className="space-y-4 rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm"
+        className="space-y-4 rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm"
       >
         <h2 className="font-display text-2xl font-semibold text-savannah">
           Add New Package
@@ -49,12 +49,12 @@ export default async function AdminPackagesPage() {
             name="title"
             required
             placeholder="Package Title"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <select
             name="category"
             defaultValue="safari"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           >
             {CATEGORIES.map(([key, label]) => (
               <option key={key} value={key}>
@@ -65,7 +65,7 @@ export default async function AdminPackagesPage() {
           <select
             name="destination_id"
             defaultValue=""
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           >
             <option value="">Link Destination (optional)</option>
             {destinations.map((dest) => (
@@ -83,7 +83,7 @@ export default async function AdminPackagesPage() {
             min={1}
             defaultValue={3}
             placeholder="Days"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="duration_nights"
@@ -91,37 +91,37 @@ export default async function AdminPackagesPage() {
             min={0}
             defaultValue={2}
             placeholder="Nights"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="price_kes"
             type="number"
             placeholder="Price (KES)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <input
             name="price_usd"
             type="number"
             placeholder="Price (USD)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
         </div>
 
         <input
           name="cover_image_url"
           placeholder="Cover Image URL"
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
         <input
           name="summary"
           placeholder="Short summary for cards"
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
         <textarea
           name="description"
           rows={3}
           placeholder="Full package description..."
-          className="w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+          className="w-full rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
         />
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -129,13 +129,13 @@ export default async function AdminPackagesPage() {
             name="inclusions"
             rows={3}
             placeholder="Inclusions (one per line)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
           <textarea
             name="exclusions"
             rows={3}
             placeholder="Exclusions (one per line)"
-            className="rounded-xl border border-savannah/20 bg-ivory px-4 py-2.5 text-sm"
+            className="rounded-xl border border-border-light bg-ivory px-4 py-2.5 text-sm"
           />
         </div>
 
@@ -159,9 +159,9 @@ export default async function AdminPackagesPage() {
         </div>
       </form>
 
-      <div className="overflow-x-auto rounded-2xl border border-savannah/10 bg-alabaster shadow-sm">
+      <div className="overflow-x-auto rounded-2xl border border-border-light bg-alabaster shadow-sm">
         <table className="w-full text-left text-sm">
-          <thead className="border-b border-savannah/10 bg-sand/50 text-xs uppercase tracking-wider text-slate-warm">
+          <thead className="border-b border-border-light bg-sand-soft text-xs uppercase tracking-wider text-slate-warm">
             <tr>
               <th className="px-4 py-3">Package</th>
               <th className="px-4 py-3">Category</th>
@@ -170,7 +170,7 @@ export default async function AdminPackagesPage() {
               <th className="px-4 py-3 text-right">Actions</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-savannah/10">
+          <tbody className="divide-y divide-border-light">
             {packages.length === 0 ? (
               <tr>
                 <td colSpan={5} className="px-4 py-8 text-center text-slate-warm">

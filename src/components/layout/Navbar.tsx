@@ -21,7 +21,7 @@ export function Navbar({ settings }: { settings: SiteSettings }) {
   const { currency, toggleCurrency } = useCurrency();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-savannah/10 bg-ivory/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border-light bg-ivory backdrop-blur-md">
       {settings.announcement_bar?.enabled && settings.announcement_bar?.text && (
         <div className="bg-savannah px-4 py-2 text-center text-xs font-medium text-ivory">
           {settings.announcement_bar.link_url ? (
@@ -52,7 +52,7 @@ export function Navbar({ settings }: { settings: SiteSettings }) {
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-ink/80 transition-colors hover:text-savannah"
+              className="text-sm font-medium text-ink-muted transition-colors hover:text-savannah"
             >
               {item.label}
             </Link>
@@ -63,7 +63,7 @@ export function Navbar({ settings }: { settings: SiteSettings }) {
           <button
             type="button"
             onClick={toggleCurrency}
-            className="rounded-full border border-savannah/20 px-3 py-1.5 text-xs font-semibold tracking-wider text-savannah transition-colors hover:border-savannah hover:bg-sand"
+            className="rounded-full border border-border-light px-3 py-1.5 text-xs font-semibold tracking-wider text-savannah transition-colors hover:border-savannah hover:bg-sand"
             aria-label="Switch currency"
           >
             {currency}
@@ -80,7 +80,7 @@ export function Navbar({ settings }: { settings: SiteSettings }) {
           <button
             type="button"
             onClick={toggleCurrency}
-            className="rounded-full border border-savannah/20 px-2.5 py-1 text-xs font-semibold text-savannah"
+            className="rounded-full border border-border-light px-2.5 py-1 text-xs font-semibold text-savannah"
           >
             {currency}
           </button>
@@ -96,7 +96,7 @@ export function Navbar({ settings }: { settings: SiteSettings }) {
       </div>
 
       {menuOpen && (
-        <div className="border-t border-savannah/10 bg-ivory px-4 pb-6 pt-4 lg:hidden">
+        <div className="border-t border-border-light bg-ivory px-4 pb-6 pt-4 lg:hidden">
           <nav className="flex flex-col space-y-3">
             {NAV_LINKS.map((item) => (
               <Link

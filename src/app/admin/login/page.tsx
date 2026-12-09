@@ -9,7 +9,7 @@ export default function AdminLoginPage() {
 
   return (
     <div className="flex min-h-[80vh] items-center justify-center px-4">
-      <div className="w-full max-w-md rounded-2xl border border-savannah/10 bg-alabaster p-8 shadow-sm">
+      <div className="w-full max-w-md rounded-2xl border border-border-light bg-alabaster p-8 shadow-sm">
         <p className="text-xs font-semibold uppercase tracking-[0.25em] text-terracotta">
           RoamAfrica Staff Portal
         </p>
@@ -29,7 +29,7 @@ export default function AdminLoginPage() {
               type="email"
               required
               placeholder="admin@roamafrica.com"
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
             />
           </div>
           <div>
@@ -40,7 +40,7 @@ export default function AdminLoginPage() {
               name="password"
               type="password"
               required
-              className="mt-1.5 w-full rounded-xl border border-savannah/20 bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-border-light bg-ivory px-4 py-3 text-sm text-ink focus:border-savannah focus:outline-none"
             />
           </div>
 

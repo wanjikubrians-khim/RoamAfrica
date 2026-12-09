@@ -26,14 +26,14 @@ export default async function AdminReviewsPage() {
 
       <div className="space-y-4">
         {reviews.length === 0 ? (
-          <div className="rounded-2xl border border-savannah/10 bg-alabaster p-10 text-center text-sm text-slate-warm">
+          <div className="rounded-2xl border border-border-light bg-alabaster p-10 text-center text-sm text-slate-warm">
             No client reviews submitted yet.
           </div>
         ) : (
           reviews.map((review) => (
             <div
               key={review.id}
-              className="rounded-2xl border border-savannah/10 bg-alabaster p-6 shadow-sm"
+              className="rounded-2xl border border-border-light bg-alabaster p-6 shadow-sm"
             >
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
@@ -72,7 +72,7 @@ export default async function AdminReviewsPage() {
                   </form>
                 </div>
               </div>
-              <p className="mt-4 text-sm leading-relaxed text-ink/85">
+              <p className="mt-4 text-sm leading-relaxed text-ink-muted">
                 {review.review_text}
               </p>
             </div>
