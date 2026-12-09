@@ -486,3 +486,243 @@ export async function getPackageBySlug(
   return data as TourPackage;
 }
 
+const FALLBACK_GALLERY: import("@/types/database").GalleryItem[] = [
+  {
+    id: "gal-1",
+    title: "Golden Hour in Maasai Mara",
+    caption: "Acacia silhouettes and open plains during an evening game drive.",
+    media_type: "image",
+    media_url:
+      "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1400&q=80",
+    thumbnail_url: null,
+    category: "safari",
+    destination_id: "dest-mara",
+    package_id: "pkg-mara",
+    is_featured: true,
+    is_published: true,
+    sort_order: 1,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: "gal-2",
+    title: "Diani Shoreline",
+    caption: "Turquoise Indian Ocean waters along Kenya's south coast.",
+    media_type: "image",
+    media_url:
+      "https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?auto=format&fit=crop&w=1400&q=80",
+    thumbnail_url: null,
+    category: "beach",
+    destination_id: "dest-diani",
+    package_id: "pkg-diani",
+    is_featured: true,
+    is_published: true,
+    sort_order: 2,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: "gal-3",
+    title: "Amboseli Elephants",
+    caption: "Elephant herds crossing the plains with Kilimanjaro on the horizon.",
+    media_type: "image",
+    media_url:
+      "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1400&q=80",
+    thumbnail_url: null,
+    category: "safari",
+    destination_id: "dest-amboseli",
+    package_id: null,
+    is_featured: true,
+    is_published: true,
+    sort_order: 3,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: "gal-4",
+    title: "Zanzibar Sunset Dhow",
+    caption: "Traditional wooden dhow sailing off Nungwi Beach.",
+    media_type: "image",
+    media_url:
+      "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=1400&q=80",
+    thumbnail_url: null,
+    category: "beach",
+    destination_id: "dest-zanzibar",
+    package_id: "pkg-zanzibar",
+    is_featured: false,
+    is_published: true,
+    sort_order: 4,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: "gal-5",
+    title: "Mount Kenya Alpine Ridge",
+    caption: "High-altitude trekking trails through Kenya's central highlands.",
+    media_type: "image",
+    media_url:
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=80",
+    thumbnail_url: null,
+    category: "hiking",
+    destination_id: null,
+    package_id: null,
+    is_featured: false,
+    is_published: true,
+    sort_order: 5,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: "gal-6",
+    title: "Rift Valley Lake Retreat",
+    caption: "Morning calm on Lake Naivasha before a boat safari.",
+    media_type: "image",
+    media_url:
+      "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1400&q=80",
+    thumbnail_url: null,
+    category: "group_trips",
+    destination_id: null,
+    package_id: null,
+    is_featured: false,
+    is_published: true,
+    sort_order: 6,
+    created_at: new Date().toISOString(),
+  },
+];
+
+const FALLBACK_BLOG_POSTS: import("@/types/database").BlogPost[] = [
+  {
+    id: "post-1",
+    title: "Best Time to Visit Maasai Mara for the Great Migration",
+    slug: "best-time-to-visit-maasai-mara-great-migration",
+    excerpt:
+      "A practical month-by-month guide to planning your Maasai Mara safari, from dramatic Mara River crossings to quiet green-season value.",
+    content:
+      "The Maasai Mara delivers remarkable wildlife sightings all year, yet timing your journey can shape your entire experience.\n\nFrom July through October, over a million wildebeest and zebra move north from the Serengeti into Kenya's Mara plains. This is peak season for river crossings and predator action, so booking lodges and 4x4 vehicles early is essential.\n\nIf you prefer fewer crowds and lower lodge rates, January to March offers crisp dry weather, abundant resident wildlife, and wonderful photography light. Whatever month you choose, packing neutral layers, binoculars, and a warm jacket for early morning drives will keep you comfortable.",
+    cover_image_url:
+      "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1400&q=80",
+    category: "destination_guide",
+    tags: ["Maasai Mara", "Safari", "Kenya"],
+    author_id: null,
+    read_time_minutes: 4,
+    is_published: true,
+    published_at: new Date().toISOString(),
+    seo_title: null,
+    seo_description: null,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: "post-2",
+    title: "Kenya Electronic Travel Authorisation (eTA) & East Africa Visa Guide",
+    slug: "kenya-eta-and-east-africa-visa-guide",
+    excerpt:
+      "Everything international travelers need to know about entering Kenya, Tanzania, Uganda, and Rwanda smoothly.",
+    content:
+      "Traveling across East Africa is more straightforward than ever when you prepare your entry documents in advance.\n\nMost international visitors entering Kenya apply online for the Kenya Electronic Travel Authorisation (eTA) at least 72 hours before departure. You will need a passport valid for at least six months, return flight confirmation, and hotel or safari booking confirmation.\n\nIf your itinerary combines Kenya, Uganda, and Rwanda, ask our travel planners about the East Africa Tourist Visa so you can cross borders seamlessly without separate applications.",
+    cover_image_url:
+      "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1400&q=80",
+    category: "visa_info",
+    tags: ["Visa", "Kenya eTA", "Travel Tips"],
+    author_id: null,
+    read_time_minutes: 5,
+    is_published: true,
+    published_at: new Date().toISOString(),
+    seo_title: null,
+    seo_description: null,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+  {
+    id: "post-3",
+    title: "What to Pack for a Kenya Safari and Coastal Holiday",
+    slug: "what-to-pack-kenya-safari-and-beach",
+    excerpt:
+      "Smart packing tips for combining cool highland game drives with warm Indian Ocean beach days in Diani or Zanzibar.",
+    content:
+      "A bush-and-beach holiday in East Africa covers two distinct climates, so layering is the secret to packing light.\n\nFor safari days, choose breathable cotton or linen in khaki, olive, and sand tones, plus a light fleece for chilly 6:00 AM game drives. Soft-sided duffel bags are ideal if your itinerary includes light bush flights to Maasai Mara or Ukunda.\n\nFor the coast, add reef-safe sunscreen, light resort wear, sandals, and a waterproof pouch for dhow excursions.",
+    cover_image_url:
+      "https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?auto=format&fit=crop&w=1400&q=80",
+    category: "travel_tips",
+    tags: ["Packing", "Diani Beach", "Safari Tips"],
+    author_id: null,
+    read_time_minutes: 4,
+    is_published: true,
+    published_at: new Date().toISOString(),
+    seo_title: null,
+    seo_description: null,
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+  },
+];
+
+export async function getGalleryItems() {
+  const supabase = await createClient();
+  if (!supabase) return FALLBACK_GALLERY;
+
+  const { data, error } = await supabase
+    .from("gallery_items")
+    .select("*")
+    .eq("is_published", true)
+    .order("sort_order", { ascending: true });
+
+  if (error || !data || data.length === 0) return FALLBACK_GALLERY;
+  return data as import("@/types/database").GalleryItem[];
+}
+
+export async function getApprovedTestimonials(): Promise<Testimonial[]> {
+  const supabase = await createClient();
+  if (!supabase) return FALLBACK_TESTIMONIALS;
+
+  const { data, error } = await supabase
+    .from("testimonials")
+    .select("*")
+    .eq("status", "approved")
+    .order("created_at", { ascending: false });
+
+  if (error || !data || data.length === 0) return FALLBACK_TESTIMONIALS;
+  return data as Testimonial[];
+}
+
+export async function getBlogPosts(category?: string) {
+  const supabase = await createClient();
+  if (!supabase) {
+    return category
+      ? FALLBACK_BLOG_POSTS.filter((p) => p.category === category)
+      : FALLBACK_BLOG_POSTS;
+  }
+
+  let query = supabase
+    .from("blog_posts")
+    .select("*")
+    .eq("is_published", true)
+    .order("published_at", { ascending: false });
+
+  if (category) {
+    query = query.eq("category", category);
+  }
+
+  const { data, error } = await query;
+  if (error || !data || data.length === 0) {
+    return category
+      ? FALLBACK_BLOG_POSTS.filter((p) => p.category === category)
+      : FALLBACK_BLOG_POSTS;
+  }
+  return data as import("@/types/database").BlogPost[];
+}
+
+export async function getBlogPostBySlug(slug: string) {
+  const supabase = await createClient();
+  if (!supabase) {
+    return FALLBACK_BLOG_POSTS.find((p) => p.slug === slug) ?? null;
+  }
+
+  const { data, error } = await supabase
+    .from("blog_posts")
+    .select("*")
+    .eq("slug", slug)
+    .eq("is_published", true)
+    .maybeSingle();
+
+  if (error || !data) {
+    return FALLBACK_BLOG_POSTS.find((p) => p.slug === slug) ?? null;
+  }
+  return data as import("@/types/database").BlogPost;
+}
+
+
