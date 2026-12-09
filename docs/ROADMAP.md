@@ -1,4 +1,4 @@
-# Implementation Roadmap & Git Workflow — RoamAfrica
+# Implementation Roadmap & Git Workflow - RoamAfrica
 
 ## 1. Git Branching & Workflow
 

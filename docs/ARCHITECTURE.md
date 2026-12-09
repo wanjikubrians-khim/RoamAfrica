@@ -1,4 +1,4 @@
-# System Architecture — RoamAfrica
+# System Architecture - RoamAfrica
 
 ## 1. Architectural Overview
 
@@ -30,7 +30,7 @@ flowchart TB
     subgraph External["External Services"]
         Resend["Resend\n(Transactional Emails)"]
         WhatsApp["WhatsApp Click-to-Chat"]
-        Pesapal["Pesapal API v3\n(M-Pesa + Cards — Phase 2)"]
+        Pesapal["Pesapal API v3\n(M-Pesa + Cards - Phase 2)"]
     end
 
     PublicUser --> PublicPages
@@ -130,7 +130,7 @@ RoamAfrica/
 - **Supabase Storage** buckets:
   - `destinations` (public read, admin write)
   - `packages` (public read, admin write)
-  - `gallery` (public read, admin write — photos & compressed MP4/WebM videos)
+  - `gallery` (public read, admin write - photos & compressed MP4/WebM videos)
   - `blog` (public read, admin write)
   - `reviews` (public read, validated client upload or admin write with file size/type limits)
 - Images are served via Next.js `<Image />` with Supabase Storage remote patterns configured for automatic WebP/AVIF optimization and responsive `srcset`.

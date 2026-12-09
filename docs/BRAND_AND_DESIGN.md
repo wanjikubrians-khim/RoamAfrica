@@ -1,8 +1,8 @@
-# Brand & Design System — RoamAfrica
+# Brand & Design System - RoamAfrica
 
 ## 1. Visual Direction
 
-RoamAfrica's visual identity balances **editorial luxury** with **warm African adventure**. The interface is intentionally spacious, photography-led, and uncluttered—feeling like a bespoke travel magazine paired with an effortless modern booking engine.
+RoamAfrica's visual identity balances **editorial luxury** with **warm African adventure**. The interface is intentionally spacious, photography-led, and uncluttered - feeling like a bespoke travel magazine paired with an effortless modern booking engine.
 
 ### Core Design Principles
 - **Photography First**: Large, breathing aspect ratios with subtle dark gradients behind white text for legibility.
@@ -33,9 +33,9 @@ RoamAfrica's visual identity balances **editorial luxury** with **warm African a
 
 Paired via `next/font/google` for zero layout shift:
 
-- **Display / Editorial Headings**: **`Cormorant Garamond`** (or `Playfair Display`) — Refined, high-contrast serif that evokes boutique hospitality and luxury travel.
+- **Display / Editorial Headings**: **`Cormorant Garamond`** (or `Playfair Display`) - Refined, high-contrast serif that evokes boutique hospitality and luxury travel.
   - Used for hero headlines (*"Discover. Explore. Experience."*), destination titles, and section headers.
-- **UI & Body Copy**: **`Plus Jakarta Sans`** — Clean, modern geometric sans-serif with crisp legibility on mobile screens.
+- **UI & Body Copy**: **`Plus Jakarta Sans`** - Clean, modern geometric sans-serif with crisp legibility on mobile screens.
   - Used for navigation, package details, pricing, itineraries, forms, and the Admin Dashboard.
 
 ---

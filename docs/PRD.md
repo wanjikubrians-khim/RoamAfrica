@@ -1,8 +1,8 @@
-# Product Requirements Document (PRD) — RoamAfrica
+# Product Requirements Document (PRD) - RoamAfrica
 
 ## 1. Executive Summary
 
-RoamAfrica is a complete digital platform for a Tours and Travel company targeting both **local (Kenyan/East African)** and **international** clients. Beyond acting as a visual showcase for destinations and curated itineraries, the platform serves as a lead-generation, booking, and content-management engine—allowing clients to explore trips, request bookings or custom itineraries, enquire about flights and hotels, and enabling the business owner to manage all content independently from an Admin Dashboard.
+RoamAfrica is a complete digital platform for a Tours and Travel company targeting both **local (Kenyan/East African)** and **international** clients. Beyond acting as a visual showcase for destinations and curated itineraries, the platform serves as a lead-generation, booking, and content-management engine - allowing clients to explore trips, request bookings or custom itineraries, enquire about flights and hotels, and enabling the business owner to manage all content independently from an Admin Dashboard.
 
 ---
 
@@ -85,7 +85,7 @@ RoamAfrica is a complete digital platform for a Tours and Travel company targeti
   - Unique booking reference code (e.g., `ROAM-2026-XXXX`) displayed immediately on submission.
   - Automated confirmation email sent to the client and instant alert email sent to RoamAfrica admin.
   - Optional "Continue on WhatsApp" button pre-filled with the booking reference.
-- **Online Payments (Phase 2 — Pesapal)**:
+- **Online Payments (Phase 2 - Pesapal)**:
   - Support deposits or full payments via **Pesapal** (M-Pesa, Airtel Money, Visa, Mastercard).
   - Booking record tracks payment status (`unpaid`, `deposit_paid`, `paid`, `refunded`).
 

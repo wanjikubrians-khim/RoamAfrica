@@ -1,4 +1,4 @@
-# Database Schema — RoamAfrica (Supabase / PostgreSQL)
+# Database Schema - RoamAfrica (Supabase / PostgreSQL)
 
 All tables live in the `public` schema with **Row Level Security (RLS)** enabled. Timestamps use `timestamptz` defaulting to `now()`.
 
@@ -152,7 +152,7 @@ Showcases Kenya, East Africa, Africa, and international destinations.
 | `cover_image_url` | `text` | Primary hero image |
 | `gallery_urls` | `jsonb` | Array of `{ url, type: 'image'\|'video', caption }` |
 | `activities` | `text[]` | e.g., `['Game Drives', 'Hot Air Balloon', 'Cultural Visits']` |
-| `best_time_to_visit` | `text` | e.g., `"July – October (Great Migration)"` |
+| `best_time_to_visit` | `text` | e.g., `"July  to  October (Great Migration)"` |
 | `estimated_cost_kes` | `numeric(12,2)` | Starting estimate in KES |
 | `estimated_cost_usd` | `numeric(12,2)` | Starting estimate in USD |
 | `is_featured` | `boolean` | Show on homepage (default `false`) |
@@ -319,7 +319,7 @@ Travel guide articles, visa info, tips, and announcements.
 
 ---
 
-### 2.11 `payments` (Phase 2 — Pesapal Ready)
+### 2.11 `payments` (Phase 2 - Pesapal Ready)
 | Column | Type | Notes |
 | :--- | :--- | :--- |
 | `id` | `uuid` PK | Default `gen_random_uuid()` |

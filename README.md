@@ -1,4 +1,4 @@
-# RoamAfrica — Tours & Travel Platform
+# RoamAfrica - Tours & Travel Platform
 
 > **Discover. Explore. Experience.**
 
@@ -24,11 +24,11 @@ RoamAfrica is a modern, full-featured Tours & Travel web platform designed to at
 
 All project planning documents live in the [`docs/`](./docs/) directory:
 
-1. [**Product Requirements Document (PRD)**](./docs/PRD.md) — Complete functional & non-functional requirements mapped from the client brief.
-2. [**System Architecture**](./docs/ARCHITECTURE.md) — Application structure, routing, Supabase integration, SEO architecture, and Pesapal payment design.
-3. [**Database Schema**](./docs/DATABASE_SCHEMA.md) — PostgreSQL tables, relationships, Row Level Security (RLS) policies, and storage buckets.
-4. [**Brand & Design System**](./docs/BRAND_AND_DESIGN.md) — Visual identity, color palette, typography, and mobile-first UI principles.
-5. [**Implementation Roadmap & Git Workflow**](./docs/ROADMAP.md) — Phased delivery milestones and branching conventions.
+1. [**Product Requirements Document (PRD)**](./docs/PRD.md) - Complete functional & non-functional requirements mapped from the client brief.
+2. [**System Architecture**](./docs/ARCHITECTURE.md) - Application structure, routing, Supabase integration, SEO architecture, and Pesapal payment design.
+3. [**Database Schema**](./docs/DATABASE_SCHEMA.md) - PostgreSQL tables, relationships, Row Level Security (RLS) policies, and storage buckets.
+4. [**Brand & Design System**](./docs/BRAND_AND_DESIGN.md) - Visual identity, color palette, typography, and mobile-first UI principles.
+5. [**Implementation Roadmap & Git Workflow**](./docs/ROADMAP.md) - Phased delivery milestones and branching conventions.
 
 ---
 
@@ -36,8 +36,8 @@ All project planning documents live in the [`docs/`](./docs/) directory:
 
 This repository uses a two-branch workflow:
 
-- **`main`** — Production-ready, stable releases only. Protected from direct commits once development begins; updated via pull requests / merges from `dev`.
-- **`dev`** — Active integration and development branch. All features, fixes, and schema updates are built and verified here before merging into `main`.
+- **`main`** - Production-ready, stable releases only. Protected from direct commits once development begins; updated via pull requests / merges from `dev`.
+- **`dev`** - Active integration and development branch. All features, fixes, and schema updates are built and verified here before merging into `main`.
 
 ### Typical Workflow
 ```bash
